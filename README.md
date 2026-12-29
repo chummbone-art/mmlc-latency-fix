@@ -1,4 +1,4 @@
-Mega Man Legacy Collection has a frame of input lag due to an ordering mistake in the code.
+Mega Man Legacy Collection has one extra frame of input lag due to an ordering mistake in the code.
 This patches this mistake and adds in an experimental Run Ahead mode. 
 
 To enable it, simply move the two files into the Suzy folder in /.local/share/Steam/steamapps/common/Suzy
